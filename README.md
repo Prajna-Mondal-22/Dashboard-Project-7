@@ -82,7 +82,7 @@ These filters allow users to explore different segments of the bike market.
 3. Open the `proj-7.pbix` file.
 4. Explore the dashboard using the available charts and slicers.
 
-## linkedin link - 
+## linkedin link - https://lnkd.in/p/dv9Y2jw6
 
 ## 👩‍💻 Author
 
